@@ -1,0 +1,22 @@
+# Never commit secrets
+*.pfx
+*.pem
+*.key
+*.env
+.env*
+*secret*
+*password*
+credentials*
+
+# Virtual machine files (too big for GitHub)
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+*.ova
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
